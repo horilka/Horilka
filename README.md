@@ -1,6 +1,6 @@
 # ¡Hola! Soy Francisco Sanchez 👋 | Desarrollador Full Stack & AI Enthusiast
 
-Desarrollador de software especializado en desarrollo **Full Stack**, soluciones **Web3**, automatización de flujos de trabajo e integración avanzada de **Modelos de Inteligencia Artificial (LLMs)** y agentes autónomos. Me enfoco en crear aplicaciones web modernas, robustas y de alto rendimiento, uniendo arquitecturas limpias con herramientas de vanguardia tecnológica.
+Desarrollador de software especializado en desarrollo **Full Stack**, soluciones **Web3**, automatización de flujos de trabajo e integración avanzada de **Modelos de Inteligencia Artificial (LLMs)**, agentes autónomos y herramientas de desarrollo de última generación. Me enfoco en crear aplicaciones web modernas, robustas y de alto rendimiento.
 
 ---
 
@@ -14,11 +14,13 @@ Desarrollador de software especializado en desarrollo **Full Stack**, soluciones
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
 
-**IA, LLMs & Agentes Autónomos**
+**IA, Agentes & Ecosistema Local**
+![OpenClaw](https://img.shields.io/badge/OpenClaw-FF6B6B?style=for-the-badge&logo=robot&logoColor=white)
+![Herdr](https://img.shields.io/badge/Herdr_Core-4A90E2?style=for-the-badge&logo=terminal&logoColor=white)
+![Obsidian](https://img.shields.io/badge/Obsidian-7C3AED?style=for-the-badge&logo=obsidian&logoColor=white)
 ![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
 ![LM Studio](https://img.shields.io/badge/LM_Studio-10A37F?style=for-the-badge&logo=brain&logoColor=white)
-![MCP (Model Context Protocol)](https://img.shields.io/badge/MCP-Protocol-412991?style=for-the-badge&logo=openai&logoColor=white)
-![OpenAI / APIs](https://img.shields.io/badge/AI_Integrations-412991?style=for-the-badge&logo=openai&logoColor=white)
+![MCP (Model Context Protocol)](https://img.shields.io/badge/MCP_Protocol-412991?style=for-the-badge&logo=openai&logoColor=white)
 
 **Web3, DevOps & Herramientas**
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
@@ -28,9 +30,13 @@ Desarrollador de software especializado en desarrollo **Full Stack**, soluciones
 
 ---
 
-### 🧠 Inteligencia Artificial y Automatización
+### 🧠 Inteligencia Artificial, Agentes y Automatización Avanzada
 
-Experiencia práctica avanzada trabajando con **LLMs locales** (Ollama, LM Studio), enrutadores de modelos de IA (OmniRoute), servidores **MCP** (Model Context Protocol para GitHub, Docker, Playwright, Obsidian y Firebase) y sistemas de agentes autónomos para optimizar el ciclo de desarrollo de software.
+Stack de desarrollo potenciado por herramientas locales de alto rendimiento:
+* **OpenClaw**: Pasarela y nodo de automatización inteligente multi-canal.
+* **Herdr & herdr-core (`hc`)**: Orquestación y persistencia robusta de terminales y agentes en segundo plano.
+* **Obsidian (Bóveda local en D:\ai-stack)**: Gestión de conocimiento y documentación técnica integrada mediante servidores **MCP**.
+* **LLMs locales y Cloud**: Ollama, LM Studio y OmniRoute con soporte para modelos multimodales y de razonamiento.
 
 ---
 
@@ -49,7 +55,7 @@ Experiencia práctica avanzada trabajando con **LLMs locales** (Ollama, LM Studi
 ### 📊 Estadísticas de GitHub
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=3000&pause=1000&color=7AA2F7&center=true&vCenter=true&width=435&lines=Full+Stack+%2B+Web3+Developer;LLMs+%2B+Local+AI+Enthusiast;MCP+%2B+Autonomous+Agents" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=3000&pause=1000&color=7AA2F7&center=true&vCenter=true&width=450&lines=Full+Stack+%2B+Web3+Developer;OpenClaw+%2B+Herdr+%2B+Obsidian;LLMs+%2B+MCP+%2B+Local+AI" alt="Typing SVG" />
   <img src="https://ghchart.rshah.org/7aa2f7/horilka" alt="Gráfica de contribución de horilka" width="100%" />
 </p>
 
