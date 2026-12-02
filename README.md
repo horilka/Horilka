@@ -35,7 +35,7 @@ Desarrollador de software especializado en desarrollo **Full Stack**, soluciones
 Stack de desarrollo potenciado por herramientas locales de alto rendimiento:
 * **OpenClaw**: Pasarela y nodo de automatización inteligente multi-canal.
 * **Herdr & herdr-core (`hc`)**: Orquestación y persistencia robusta de terminales y agentes en segundo plano.
-* **Obsidian (Bóveda local en D:\ai-stack)**: Gestión de conocimiento y documentación técnica integrada mediante servidores **MCP**.
+* **Obsidian (Bóveda local **: Gestión de conocimiento y documentación técnica integrada mediante servidores **MCP**.
 * **LLMs locales y Cloud**: Ollama, LM Studio y OmniRoute con soporte para modelos multimodales y de razonamiento.
 
 ---
