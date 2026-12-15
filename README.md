@@ -1,10 +1,8 @@
 # Francisco Sanchez
 
-Desarrollador full stack en Madrid. Construyo productos web con Vue y Node, y paso buena parte del tiempo integrando LLMs, agentes y automatización en mi forma de trabajar.
+Desarrollador full stack en Madrid, experto en front-end. Construyo productos web con Vue y Node, con foco en escalabilidad y optimización. Me interesa el software que resuelve problemas reales y aguanta el crecimiento sin volverse un dolor de cabeza.
 
-Me interesa el software que resuelve problemas concretos. Menos demos, más cosas que la gente use.
-
-Cuando no estoy programando, probablemente esté configurando un teclado o probando un modelo local.
+Cuando tiene sentido, integro LLMs y automatización en el flujo de trabajo.
 
 ## Ahora
 
@@ -39,11 +37,11 @@ Tracker de portafolios cripto con soporte para EVM, Solana, Bitcoin y TON. Inclu
 
 Una pared de badges no dice mucho. La mejor forma de ver lo que hago es abrir los proyectos.
 
-## Cómo trabajo
+## Enfoque
 
-- Si algo se repite tres veces, termina siendo un script.
-- Prefiero código simple y aburrido que magia difícil de mantener.
-- Me gusta probar las herramientas antes de recomendarlas; por eso tengo medio stack de IA corriendo en local.
+- **Front-end:** interfaces en Vue 3 y TypeScript, cuidadas al detalle y fáciles de mantener.
+- **Escalabilidad:** arquitectura modular, estado predecible y componentes que no se convierten en deuda técnica.
+- **Optimización:** bundle pequeño, carga rápida y renders que no hacen sudar al navegador.
 
 ## Contacto
 
